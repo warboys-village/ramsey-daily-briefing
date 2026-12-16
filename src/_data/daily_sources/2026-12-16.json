@@ -6,7 +6,7 @@
       "id": "google-news",
       "name": "Google News (Ramsey)",
       "type": "rss",
-      "itemCount": 4,
+      "itemCount": 3,
       "status": "ok",
       "url": "https://news.google.com/rss/search?q=Ramsey+Cambridgeshire&hl=en-GB&gl=GB&ceid=GB:en"
     },
@@ -14,7 +14,7 @@
       "id": "hunts-post",
       "name": "The Hunts Post News",
       "type": "rss",
-      "itemCount": 4,
+      "itemCount": 3,
       "status": "ok",
       "url": "https://www.huntspost.co.uk/news/rss"
     },
@@ -67,19 +67,9 @@
       "url": "https://www.abbey.college/weekly-updates"
     }
   ],
-  "processedItemCount": 11,
-  "rawItemCount": 31,
+  "processedItemCount": 9,
+  "rawItemCount": 29,
   "rawItems": [
-    {
-      "id": "CBMimwFBVV95cUxOT01JRllDUHpJTng0MXV3TXNsLTgwTjFyYVI2Q3J1dzNxdi1FTmdGZ1ZLRDI0Uk54WXhvOENOUHYxSU84UVR2ejJpRDRsWjJZcURLMEtoS2JUaFZTSDEwLW4xNC1KUU1RUENpVks3dlNOWlh4Y3dtRm9RSXRiQkk1al81ZHo5ckNLNDB5T1BFcWdyNnk0b2MtV055QdIBoAFBVV95cUxNZzktdkhOa3VYTi1Lal9qQUV0emEzb01vVjZub2hwdWttQldZTkhscl9kcGZUVmt6cjgtUUF1cVNZS1Q0TWw0RGtGQ1lJMUFxbzI0Z01vWjhPZFRHdElENk1YT1RnR0M4RklidjM2OGszTWpYZl9RY2c2U3VBcVY1VXBXcU1za3I1ZGVVcW5GQUVuX1lJWjlPWDlILThEOEpW",
-      "title": "Extra buses to run across Cambridgeshire over festive period - Cambridge News",
-      "content": "Extra buses to run across Cambridgeshire over festive period  Cambridge News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT01JRllDUHpJTng0MXV3TXNsLTgwTjFyYVI2Q3J1dzNxdi1FTmdGZ1ZLRDI0Uk54WXhvOENOUHYxSU84UVR2ejJpRDRsWjJZcURLMEtoS2JUaFZTSDEwLW4xNC1KUU1RUENpVks3dlNOWlh4Y3dtRm9RSXRiQkk1al81ZHo5ckNLNDB5T1BFcWdyNnk0b2MtV055QdIBoAFBVV95cUxNZzktdkhOa3VYTi1Lal9qQUV0emEzb01vVjZub2hwdWttQldZTkhscl9kcGZUVmt6cjgtUUF1cVNZS1Q0TWw0RGtGQ1lJMUFxbzI0Z01vWjhPZFRHdElENk1YT1RnR0M4RklidjM2OGszTWpYZl9RY2c2U3VBcVY1VXBXcU1za3I1ZGVVcW5GQUVuX1lJWjlPWDlILThEOEpW?oc=5",
-      "date": "2026-12-15T18:10:00.000Z",
-      "category": "News",
-      "sourceId": "google-news",
-      "sourceName": "Google News (Ramsey)"
-    },
     {
       "id": "CBMimwFBVV95cUxPdHAxSHNVVVdpdzhRa0Q3WGtPQVB1TW1jXzc1RlFqVnpwQUxvMWxwSmdVMklYZ29KR242S3NHak1wYnB0MVp2aUZxdHUteHA3SnZPd0NEdWxkVnVTbmZ2Mjg2cHBaekhYalVKVmhCR0oycnBqbGlPSHNubVR2WFM2SDhrSy1CLWpOQmJReHVmWmtQdFhVYXlSZ1EyWQ",
       "title": "Drug driver jailed after crash left man fighting for his life and family injured - Ely Standard",
@@ -91,11 +81,11 @@
       "sourceName": "Google News (Ramsey)"
     },
     {
-      "id": "CBMimgFBVV95cUxQSzE5TG1nYXE3ZFJBTThINGxSZjBjdm41UVRNZUcxMGhWZTBjN3k2cjI1am5xaGJoMXc3d3VTS2Ffc083bm9mTWJLS2t0b21WN2tfQVdFSUVoX2ViTFdGMzZSYnhVb203bFhOVlBpeHVWTFJoVkswYzRDQTJHeGpuRC0tRG05OVR6V19neXJycC1Qa3RkSlVRb1p3",
-      "title": "Motorcyclist seriously injured after crash with Audi in Hunts town - The Hunts Post",
-      "content": "Motorcyclist seriously injured after crash with Audi in Hunts town  The Hunts Post",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSzE5TG1nYXE3ZFJBTThINGxSZjBjdm41UVRNZUcxMGhWZTBjN3k2cjI1am5xaGJoMXc3d3VTS2Ffc083bm9mTWJLS2t0b21WN2tfQVdFSUVoX2ViTFdGMzZSYnhVb203bFhOVlBpeHVWTFJoVkswYzRDQTJHeGpuRC0tRG05OVR6V19neXJycC1Qa3RkSlVRb1p3?oc=5",
-      "date": "2026-11-16T08:00:00.000Z",
+      "id": "CBMimAFBVV95cUxOaE10UVVUWEJfai10ZDhjZ0VURklzTTRzZEZMU3Y2aHFtd1RwOWNfY0pFTEMwaGlJTWVKWWVvUVR1NFk5NUpIVVFQRjR1Z0lUX3hrSXhsc2hTSU81aVB6SkRmLXFGT05zdjJqU25QcldxdktPMUMyY0dRSXp6OTRoamRsd0ZSd0JuSm1DMzRJRDE1SzBZdlZHVg",
+      "title": "Face of abuser who strangled ex in front of their children - Cambs Times",
+      "content": "Face of abuser who strangled ex in front of their children  Cambs Times",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaE10UVVUWEJfai10ZDhjZ0VURklzTTRzZEZMU3Y2aHFtd1RwOWNfY0pFTEMwaGlJTWVKWWVvUVR1NFk5NUpIVVFQRjR1Z0lUX3hrSXhsc2hTSU81aVB6SkRmLXFGT05zdjJqU25QcldxdktPMUMyY0dRSXp6OTRoamRsd0ZSd0JuSm1DMzRJRDE1SzBZdlZHVg?oc=5",
+      "date": "2026-12-14T15:06:00.000Z",
       "category": "News",
       "sourceId": "google-news",
       "sourceName": "Google News (Ramsey)"
@@ -141,221 +131,211 @@
       "sourceName": "The Hunts Post News"
     },
     {
-      "id": "93947749aeecf3b2b1e78f07a2b32417",
-      "title": "Protest camp's tribute to Eamonn Holmes who joined fight against animal testing",
-      "content": "An animal protest camp in Cambridgeshire has paid an emotional tribute to broadcaster and supporter Eamonn Holmes who died this week. The 67-year-old former presenter of This Morning passed away in Belfast at the age of 67, eight months after suffering a stroke. Holmes visited Camp Beagle, which has maintained a permanent 24-hour presence outside MBR Acres, in Wyton, near Huntingdon, in September last year. The broadcaster visited the camp to call for the end to animal testing and backed an initiative launched by Alan Carr's ex-husband Paul Drayton. Speaking at the time, he said: \"It is an honour and a privilege to be here today, seeing the passion and commitment of the Camp Beagle activists was truly inspiring. \"It’s quite simple, something is either right, or it is wrong, and this is patently wrong. He added: \"Seeing the tireless work at Camp Beagle and the impact of Paul Drayton’s ‘Turn a Blind Eye’ campaign is truly moving. \"I’m here to support both the activists on the ground and Paul’s powerful online efforts to push for ethical, non-animal alternatives in scientific research, I applaud you all.\" Holmes served as patron of UK-based dog rescue charity K-9 Angels (Image: Camp Beagle) His visit followed high-profile support from celebrities, including Faye Winter, Jessie Wallace, Jack Fincham, and DJ Fat Tony. Holmes served as patron of UK-based dog rescue charity K-9 Angels and was among a number of high-profile backer of Camp Beagle. In a tribute posted online, a spokesp",
-      "url": "https://www.huntspost.co.uk/news/26813094.camp-beagles-tribute-eamon-holmes-mbr-acres-visit/?ref=rss",
-      "date": "2026-12-12T14:27:04.000Z",
-      "category": "News",
-      "sourceId": "hunts-post",
-      "sourceName": "The Hunts Post News"
-    },
-    {
-      "id": "abbey-college-1797386589039-0.36211963858243945",
+      "id": "abbey-college-1797439969189-0.28626085185925376",
       "title": "Abbey College: Weekly Updates",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://www.abbey.college/weekly-updates",
-      "date": "2026-12-16T02:03:09.039Z",
+      "date": "2026-12-16T16:52:49.189Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
     },
     {
-      "id": "abbey-college-1797386589039-0.02324649697954384",
+      "id": "abbey-college-1797439969189-0.6508834905456506",
       "title": "Abbey College: Whole School Community Newsletters",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://www.abbey.college/whole-school-community-round-up-newsletters",
-      "date": "2026-12-16T02:03:09.039Z",
+      "date": "2026-12-16T16:52:49.189Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
     },
     {
-      "id": "abbey-college-1797386589040-0.9761205467575635",
+      "id": "abbey-college-1797439969190-0.3119557649843778",
       "title": "Abbey College: Weekly Family Update - 09.10.26.pdf2177KB",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://media.meridiantrust.cloud/abbeycollege/Weekly Family Update - 09.10.26.pdf",
-      "date": "2026-12-16T02:03:09.040Z",
+      "date": "2026-12-16T16:52:49.190Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
     },
     {
-      "id": "abbey-college-1797386589040-0.13547669292635534",
+      "id": "abbey-college-1797439969190-0.4255487348649327",
       "title": "Abbey College: Weekly Family Update - 02.10.26.pdf2224KB",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://media.meridiantrust.cloud/abbeycollege/Weekly Family Update - 02.10.26.pdf",
-      "date": "2026-12-16T02:03:09.040Z",
+      "date": "2026-12-16T16:52:49.190Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
     },
     {
-      "id": "abbey-college-1797386589040-0.5124119931726048",
+      "id": "abbey-college-1797439969190-0.11927094945722927",
       "title": "Abbey College: Weekly Family Update - 25.09.26.pdf1695KB",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://media.meridiantrust.cloud/abbeycollege/Weekly Family Update - 25.09.26.pdf",
-      "date": "2026-12-16T02:03:09.040Z",
+      "date": "2026-12-16T16:52:49.190Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
     },
     {
-      "id": "abbey-college-1797386589040-0.48485897370130937",
+      "id": "abbey-college-1797439969190-0.3126421135114017",
       "title": "Abbey College: Weekly Family Update - 18.09.26.pdf1503KB",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://media.meridiantrust.cloud/abbeycollege/Weekly Family Update - 18.09.26.pdf",
-      "date": "2026-12-16T02:03:09.040Z",
+      "date": "2026-12-16T16:52:49.190Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
     },
     {
-      "id": "abbey-college-1797386589040-0.6776609803957154",
+      "id": "abbey-college-1797439969190-0.2988910684468735",
       "title": "Abbey College: Weekly Family Update - 11.09.26-1.pdf4626KB",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://media.meridiantrust.cloud/abbeycollege/Weekly Family Update - 11.09.26-1.pdf",
-      "date": "2026-12-16T02:03:09.040Z",
+      "date": "2026-12-16T16:52:49.190Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
     },
     {
-      "id": "abbey-college-1797386590803-0.9667614875820745",
+      "id": "abbey-college-1797439969866-0.03398145187836277",
       "title": "Abbey College Community Round-up  May 2026.pdf2636KB",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://media.meridiantrust.cloud/abbeycollege/Abbey College Community Round-up  May 2026.pdf",
-      "date": "2026-12-16T02:03:10.803Z",
+      "date": "2026-12-16T16:52:49.866Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
     },
     {
-      "id": "abbey-college-1797386590803-0.3787367618394315",
+      "id": "abbey-college-1797439969866-0.42976452884986127",
       "title": "Abbey College Community Round-up March 20261500KB",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://media.meridiantrust.cloud/abbeycollege/Abbey College Community Round-up  March 2026.pdf",
-      "date": "2026-12-16T02:03:10.803Z",
+      "date": "2026-12-16T16:52:49.866Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
     },
     {
-      "id": "abbey-college-1797386590803-0.733031412671975",
+      "id": "abbey-college-1797439969866-0.511934506576146",
       "title": "Abbey College Community Round-up February 20262337KB",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://media.meridiantrust.cloud/abbeycollege/Abbey College Community Round-up  February 2026.pdf",
-      "date": "2026-12-16T02:03:10.803Z",
+      "date": "2026-12-16T16:52:49.866Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
     },
     {
-      "id": "abbey-college-1797386593628-0.4744689027533078",
+      "id": "abbey-college-1797439970106-0.2842331704611669",
       "title": "Abbey College: Bright futures start with small sparks. ✨Click to read more",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://www.abbey.college/posts/bright-futures-start-with-small-sparks-",
-      "date": "2026-12-16T02:03:13.628Z",
+      "date": "2026-12-16T16:52:50.106Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
     },
     {
-      "id": "abbey-college-1797386593628-0.7140861098287168",
+      "id": "abbey-college-1797439970106-0.6258800532458197",
       "title": "Abbey College: G O L DClick to read more",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://www.abbey.college/posts/g-o-l-d",
-      "date": "2026-12-16T02:03:13.628Z",
+      "date": "2026-12-16T16:52:50.106Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
     },
     {
-      "id": "abbey-college-1797386593629-0.9306922117123981",
+      "id": "abbey-college-1797439970107-0.01288496503221448",
       "title": "Abbey College: Seeking Male Mentors for Groundbreaking GOAT Boys Programme",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://www.abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme",
-      "date": "2026-12-16T02:03:13.629Z",
+      "date": "2026-12-16T16:52:50.107Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
     },
     {
-      "id": "abbey-college-1797386593629-0.03306285337272952",
+      "id": "abbey-college-1797439970107-0.6807467998896515",
       "title": "Abbey College Joins Meridian Trust",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://www.abbey.college/posts/abbey-college-joins-meridian-trust",
-      "date": "2026-12-16T02:03:13.629Z",
+      "date": "2026-12-16T16:52:50.107Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
     },
     {
-      "id": "abbey-college-1797386593629-0.6879699631420615",
+      "id": "abbey-college-1797439970107-0.7665926707963826",
       "title": "Abbey College: Students donated over 100kg of food!",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://www.abbey.college/posts/students-donated-over-100kg-of-food",
-      "date": "2026-12-16T02:03:13.629Z",
+      "date": "2026-12-16T16:52:50.107Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
     },
     {
-      "id": "abbey-college-1797386597734-0.34982358007681436",
+      "id": "abbey-college-1797439970897-0.18147173712871223",
       "title": "Abbey College: Ramsey Gatehouse Sixth Form February Bulletin8817KB",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://media.meridiantrust.cloud/ramseygatehouse/Ramsey Gatehouse Sixth Form February Bulletin.pdf",
-      "date": "2026-12-16T02:03:17.734Z",
+      "date": "2026-12-16T16:52:50.897Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
     },
     {
-      "id": "abbey-college-1797386597734-0.848486088519762",
+      "id": "abbey-college-1797439970897-0.2671900606608244",
       "title": "Abbey College: Ramsey Gatehouse Sixth Form January 2026 Bulletin13254KB",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://media.meridiantrust.cloud/ramseygatehouse/Ramsey Gatehouse Sixth Form January 2026 Bulletin.pdf",
-      "date": "2026-12-16T02:03:17.734Z",
+      "date": "2026-12-16T16:52:50.897Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
     },
     {
-      "id": "abbey-college-1797386597734-0.35437880177183323",
+      "id": "abbey-college-1797439970897-0.14345303860884195",
       "title": "Abbey College: Ramsey Gatehouse Sixth Form December 25 Bulletin5482KB",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://media.meridiantrust.cloud/ramseygatehouse/Ramsey Gatehouse Sixth Form December 25 Bulletin.pdf",
-      "date": "2026-12-16T02:03:17.734Z",
+      "date": "2026-12-16T16:52:50.897Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
     },
     {
-      "id": "abbey-college-1797386597734-0.8592114860584465",
+      "id": "abbey-college-1797439970897-0.11511665473471555",
       "title": "Abbey College: Ramsey Gatehouse Sixth Form Bulletin Sept. 25483KB",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://media.meridiantrust.cloud/ramseygatehouse/Ramsey Gatehouse Sixth Form Bulletin Sept. 25-1.pdf",
-      "date": "2026-12-16T02:03:17.734Z",
+      "date": "2026-12-16T16:52:50.897Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
     },
     {
-      "id": "abbey-college-1797386597734-0.2364552904724413",
+      "id": "abbey-college-1797439970897-0.28334861308492787",
       "title": "Abbey College: Ramsey Gatehouse Sixth Form Bulletin End of Year 20251244KB",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://media.meridiantrust.cloud/ramseygatehouse/Ramsey Gatehouse Sixth Form Bulletin End of Year 2025.pdf",
-      "date": "2026-12-16T02:03:17.734Z",
+      "date": "2026-12-16T16:52:50.897Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
     },
     {
-      "id": "abbey-college-1797386597734-0.9886710766675313",
+      "id": "abbey-college-1797439970897-0.3616153045499635",
       "title": "Abbey College: Sixth Form Bulletin September 2026-1.pdf891KB",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://media.meridiantrust.cloud/ramseygatehouse/Sixth Form Bulletin September 2026-1.pdf",
-      "date": "2026-12-16T02:03:17.734Z",
+      "date": "2026-12-16T16:52:50.897Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
@@ -393,16 +373,6 @@
   ],
   "items": [
     {
-      "id": "CBMimwFBVV95cUxOT01JRllDUHpJTng0MXV3TXNsLTgwTjFyYVI2Q3J1dzNxdi1FTmdGZ1ZLRDI0Uk54WXhvOENOUHYxSU84UVR2ejJpRDRsWjJZcURLMEtoS2JUaFZTSDEwLW4xNC1KUU1RUENpVks3dlNOWlh4Y3dtRm9RSXRiQkk1al81ZHo5ckNLNDB5T1BFcWdyNnk0b2MtV055QdIBoAFBVV95cUxNZzktdkhOa3VYTi1Lal9qQUV0emEzb01vVjZub2hwdWttQldZTkhscl9kcGZUVmt6cjgtUUF1cVNZS1Q0TWw0RGtGQ1lJMUFxbzI0Z01vWjhPZFRHdElENk1YT1RnR0M4RklidjM2OGszTWpYZl9RY2c2U3VBcVY1VXBXcU1za3I1ZGVVcW5GQUVuX1lJWjlPWDlILThEOEpW",
-      "title": "Extra buses to run across Cambridgeshire over festive period - Cambridge News",
-      "content": "Extra buses to run across Cambridgeshire over festive period Cambridge News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT01JRllDUHpJTng0MXV3TXNsLTgwTjFyYVI2Q3J1dzNxdi1FTmdGZ1ZLRDI0Uk54WXhvOENOUHYxSU84UVR2ejJpRDRsWjJZcURLMEtoS2JUaFZTSDEwLW4xNC1KUU1RUENpVks3dlNOWlh4Y3dtRm9RSXRiQkk1al81ZHo5ckNLNDB5T1BFcWdyNnk0b2MtV055QdIBoAFBVV95cUxNZzktdkhOa3VYTi1Lal9qQUV0emEzb01vVjZub2hwdWttQldZTkhscl9kcGZUVmt6cjgtUUF1cVNZS1Q0TWw0RGtGQ1lJMUFxbzI0Z01vWjhPZFRHdElENk1YT1RnR0M4RklidjM2OGszTWpYZl9RY2c2U3VBcVY1VXBXcU1za3I1ZGVVcW5GQUVuX1lJWjlPWDlILThEOEpW?oc=5",
-      "date": "2026-12-15T18:10:00.000Z",
-      "category": "News",
-      "sourceId": "google-news",
-      "sourceName": "Google News (Ramsey)"
-    },
-    {
       "id": "3b703d01b70c389bc541253fcabb2890",
       "title": "Latest court results for Huntingdonshire",
       "content": "Here are the latest court results for Huntingdonshire, with offenders appearing at Huntingdon, Cambridge and Peterborough Magistrates' Courts. Joseph Wall, 42, of Parkhall Road, Somersham. On November 28, 2026, in Somersham, breached a restraining order. Imprisoned for 21 days. Andrew Burns, 41, of Maryland Avenue, Hartford, Huntingdon. On September 25, 2026, in Huntingdon, drove a Vauxhall dangerously. Disqualified for 18 months and imprisoned for 12 months. Zoe Colquitt, 55, of Spencer Drive, St Ives. On June 17, 2026, stole Manuka honey worth £64 from Holland & Barrett in Huntingdon. On November 2, failed to surrender to custody after being released on bail. Fined £40 and ordered to pay the price of the honey in compensation. Tallullah Sturt, 24, of Mill Road, Fen Drayton. On October 29...",
@@ -433,21 +403,21 @@
       "sourceName": "The Hunts Post News"
     },
     {
+      "id": "CBMimAFBVV95cUxOaE10UVVUWEJfai10ZDhjZ0VURklzTTRzZEZMU3Y2aHFtd1RwOWNfY0pFTEMwaGlJTWVKWWVvUVR1NFk5NUpIVVFQRjR1Z0lUX3hrSXhsc2hTSU81aVB6SkRmLXFGT05zdjJqU25QcldxdktPMUMyY0dRSXp6OTRoamRsd0ZSd0JuSm1DMzRJRDE1SzBZdlZHVg",
+      "title": "Face of abuser who strangled ex in front of their children - Cambs Times",
+      "content": "Face of abuser who strangled ex in front of their children Cambs Times",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaE10UVVUWEJfai10ZDhjZ0VURklzTTRzZEZMU3Y2aHFtd1RwOWNfY0pFTEMwaGlJTWVKWWVvUVR1NFk5NUpIVVFQRjR1Z0lUX3hrSXhsc2hTSU81aVB6SkRmLXFGT05zdjJqU25QcldxdktPMUMyY0dRSXp6OTRoamRsd0ZSd0JuSm1DMzRJRDE1SzBZdlZHVg?oc=5",
+      "date": "2026-12-14T15:06:00.000Z",
+      "category": "News",
+      "sourceId": "google-news",
+      "sourceName": "Google News (Ramsey)"
+    },
+    {
       "id": "4b9c79de0a8ecefa51ab60d6c9f7ba71",
       "title": "Face of abuser who strangled ex in front of their children",
       "content": "An abuser who strangled his ex-partner in front of their children has been jailed for more than three years. Christopher James, 37, became angry at the victim’s home in Ramsey on May 19 after seeing messages from her new partner. He quickly turned to violence, strangling her in front of the children and then punching and kicking to the ground a neighbour who had heard the commotion and come to help. James left but police were called and he was arrested later that day. During the investigation the victim revealed he had been violent with her before. James, of Oaklands Avenue, Wistow, near Ramsey, denied the offences. He was found guilty of controlling and coercive behaviour, two counts of ABH and intentional strangulation after a trial. He was sentenced at Peterborough Crown Court on Friday...",
       "url": "https://www.huntspost.co.uk/news/26816666.abuser-strangled-ex-partner-front-children-ramsey/?ref=rss",
       "date": "2026-12-14T15:06:00.000Z",
-      "category": "News",
-      "sourceId": "hunts-post",
-      "sourceName": "The Hunts Post News"
-    },
-    {
-      "id": "93947749aeecf3b2b1e78f07a2b32417",
-      "title": "Protest camp's tribute to Eamonn Holmes who joined fight against animal testing",
-      "content": "An animal protest camp in Cambridgeshire has paid an emotional tribute to broadcaster and supporter Eamonn Holmes who died this week. The 67-year-old former presenter of This Morning passed away in Belfast at the age of 67, eight months after suffering a stroke. Holmes visited Camp Beagle, which has maintained a permanent 24-hour presence outside MBR Acres, in Wyton, near Huntingdon, in September last year. The broadcaster visited the camp to call for the end to animal testing and backed an initiative launched by Alan Carr's ex-husband Paul Drayton. Speaking at the time, he said: \"It is an honour and a privilege to be here today, seeing the passion and commitment of the Camp Beagle activists was truly inspiring. \"It’s quite simple, something is either right, or it is wrong, and this is pat...",
-      "url": "https://www.huntspost.co.uk/news/26813094.camp-beagles-tribute-eamon-holmes-mbr-acres-visit/?ref=rss",
-      "date": "2026-12-12T14:27:04.000Z",
       "category": "News",
       "sourceId": "hunts-post",
       "sourceName": "The Hunts Post News"
@@ -463,41 +433,31 @@
       "sourceName": "Google News (Ramsey)"
     },
     {
-      "id": "CBMimgFBVV95cUxQSzE5TG1nYXE3ZFJBTThINGxSZjBjdm41UVRNZUcxMGhWZTBjN3k2cjI1am5xaGJoMXc3d3VTS2Ffc083bm9mTWJLS2t0b21WN2tfQVdFSUVoX2ViTFdGMzZSYnhVb203bFhOVlBpeHVWTFJoVkswYzRDQTJHeGpuRC0tRG05OVR6V19neXJycC1Qa3RkSlVRb1p3",
-      "title": "Motorcyclist seriously injured after crash with Audi in Hunts town",
-      "content": "Motorcyclist seriously injured after crash with Audi in Hunts town The Hunts Post",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSzE5TG1nYXE3ZFJBTThINGxSZjBjdm41UVRNZUcxMGhWZTBjN3k2cjI1am5xaGJoMXc3d3VTS2Ffc083bm9mTWJLS2t0b21WN2tfQVdFSUVoX2ViTFdGMzZSYnhVb203bFhOVlBpeHVWTFJoVkswYzRDQTJHeGpuRC0tRG05OVR6V19neXJycC1Qa3RkSlVRb1p3?oc=5",
-      "date": "2026-11-16T08:00:00.000Z",
-      "category": "News",
-      "sourceId": "google-news",
-      "sourceName": "Google News (Ramsey)"
-    },
-    {
-      "id": "abbey-college-1797386597734-0.34982358007681436",
+      "id": "abbey-college-1797439970897-0.18147173712871223",
       "title": "Abbey College: Ramsey Gatehouse Sixth Form February Bulletin8817KB",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://media.meridiantrust.cloud/ramseygatehouse/Ramsey Gatehouse Sixth Form February Bulletin.pdf",
-      "date": "2026-12-16T02:03:17.734Z",
+      "date": "2026-12-16T16:52:50.897Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
     },
     {
-      "id": "abbey-college-1797386597734-0.848486088519762",
+      "id": "abbey-college-1797439970897-0.2671900606608244",
       "title": "Abbey College: Ramsey Gatehouse Sixth Form January 2026 Bulletin13254KB",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://media.meridiantrust.cloud/ramseygatehouse/Ramsey Gatehouse Sixth Form January 2026 Bulletin.pdf",
-      "date": "2026-12-16T02:03:17.734Z",
+      "date": "2026-12-16T16:52:50.897Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
     },
     {
-      "id": "abbey-college-1797386597734-0.35437880177183323",
+      "id": "abbey-college-1797439970897-0.14345303860884195",
       "title": "Abbey College: Ramsey Gatehouse Sixth Form December 25 Bulletin5482KB",
       "content": "Official update/bulletin published by Abbey College, Ramsey.",
       "url": "https://media.meridiantrust.cloud/ramseygatehouse/Ramsey Gatehouse Sixth Form December 25 Bulletin.pdf",
-      "date": "2026-12-16T02:03:17.734Z",
+      "date": "2026-12-16T16:52:50.897Z",
       "category": "School News",
       "sourceId": "abbey-college",
       "sourceName": "Abbey College Weekly Updates"
